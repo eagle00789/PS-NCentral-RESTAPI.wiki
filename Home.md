@@ -13,6 +13,6 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 |API-Service|POST|/api/server-info/extra/authenticated|:x:|:heavy_check_mark:||||
 |API-Service|GET|/api|:x:|||||
 |API-Service|GET|/api/server-info|:heavy_check_mark:|||||
-|API-Service|GET|/api/server-info/extra|:heavy_check_mark:|||||
+|API-Service|GET|/api/server-info/extra|:heavy_check_mark:|:heavy_check_mark:||||
 |API-Service|GET|/api/health|:heavy_check_mark:|||||
 |||||||||
