@@ -2,7 +2,7 @@ Welcome to the PS-NCentral-RESTAPI wiki!
 
 Below you will find a list of all API Endpoints with (if created) links to pages explaining the corresponding Powershell CMDlet end it shows if pagination is available and implemented as well as sorting and selecting specific field. If there is no check or x in the corresponding column, the API endpoint doesn't support that feature
 
-| API Category | API Type | API Endpoint  | Implementable | Preview | Pagination | Sorting | Output field select | 
+| API Category | API Type | API Endpoint  | <span title="Whether it's implementable in the module">Implementable</span> | Preview | Pagination | Sorting | Output field select | 
 | ------------ | -------- | ------------- | ------------- | ------- | ---------- | ------- | ------------------- |
 |Access Groups|POST|/api/org-units/{orgUnitId}/device-access-groups|:heavy_check_mark:|:heavy_check_mark:||||
 |Access Groups|GET|/api/org-units/{orgUnitId}/access-groups|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
