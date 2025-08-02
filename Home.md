@@ -15,4 +15,17 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 |API-Service|GET|/api/server-info|:heavy_check_mark:|||||
 |API-Service|GET|/api/server-info/extra|:heavy_check_mark:|:heavy_check_mark:||||
 |API-Service|GET|/api/health|:heavy_check_mark:|||||
+|Authentication|POST|/api/auth/refresh|:heavy_check_mark:|||||
+|Authentication|POST|/api/auth/authenticate|:heavy_check_mark:|||||
+|Authentication|GET|/api/auth|:x:|||||
+|Authentication|GET|/api/auth/validate|:heavy_check_mark:|||||
+|Custom Properties|PUT|/api/org-units/{orgUnitId}/org-custom-property-defaults|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|PUT|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|GET|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|PUT|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|GET|/api/org-units/{orgUnitId}/org-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|
+|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties/device-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|Custom Properties|GET|/api/devices/{deviceId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:||||
 |||||||||
