@@ -2,30 +2,76 @@ Welcome to the PS-NCentral-RESTAPI wiki!
 
 Below you will find a list of all API Endpoints with (if created) links to pages explaining the corresponding Powershell CMDlet end it shows if pagination is available and implemented as well as sorting and selecting specific field. If there is no check or x in the corresponding column, the API endpoint doesn't support that feature
 
+# API Categories
+## Access Groups
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|POST|/api/org-units/{orgUnitId}/device-access-groups|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/access-groups|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|POST|/api/org-units/{orgUnitId}/access-groups|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/access-groups|:x:|:heavy_check_mark:||||
+|GET|/api/access-groups/{accessGroupId}|:heavy_check_mark:|:heavy_check_mark:||||
+
+## Active Issues
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/org-units/{orgUnitId}/active-issues|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+
+## API-Service
 | API Category | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
 | ------------ | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
-|Access Groups|POST|/api/org-units/{orgUnitId}/device-access-groups|:heavy_check_mark:|:heavy_check_mark:||||
-|Access Groups|GET|/api/org-units/{orgUnitId}/access-groups|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|Access Groups|POST|/api/org-units/{orgUnitId}/access-groups|:heavy_check_mark:|:heavy_check_mark:||||
-|Access Groups|GET|/api/access-groups|:x:|:heavy_check_mark:||||
-|Access Groups|GET|/api/access-groups/{accessGroupId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Active Issues|GET|/api/org-units/{orgUnitId}/active-issues|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|API-Service|POST|/api/server-info/extra/authenticated|:x:|:heavy_check_mark:||||
-|API-Service|GET|/api|:x:|||||
-|API-Service|GET|/api/server-info|:heavy_check_mark:|||||
-|API-Service|GET|/api/server-info/extra|:heavy_check_mark:|:heavy_check_mark:||||
-|API-Service|GET|/api/health|:heavy_check_mark:|||||
-|Authentication|POST|/api/auth/refresh|:heavy_check_mark:|||||
-|Authentication|POST|/api/auth/authenticate|:heavy_check_mark:|||||
-|Authentication|GET|/api/auth|:x:|||||
-|Authentication|GET|/api/auth/validate|:heavy_check_mark:|||||
-|Custom Properties|PUT|/api/org-units/{orgUnitId}/org-custom-property-defaults|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|PUT|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|GET|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|PUT|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|GET|/api/org-units/{orgUnitId}/org-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|
-|Custom Properties|GET|/api/org-units/{orgUnitId}/custom-properties/device-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
-|Custom Properties|GET|/api/devices/{deviceId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:||||
-|||||||||
+|POST|/api/server-info/extra/authenticated|:x:|:heavy_check_mark:||||
+|GET|/api|:x:|||||
+|GET|/api/server-info|:heavy_check_mark:|||||
+|GET|/api/server-info/extra|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/health|:heavy_check_mark:|||||
+
+## Authentication
+| API Category | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| ------------ | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|POST|/api/auth/refresh|:heavy_check_mark:|||||
+|POST|/api/auth/authenticate|:heavy_check_mark:|||||
+|GET|/api/auth|:x:|||||
+|GET|/api/auth/validate|:heavy_check_mark:|||||
+
+## Custom Properties
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|PUT|/api/org-units/{orgUnitId}/org-custom-property-defaults|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|PUT|/api/org-units/{orgUnitId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|PUT|/api/devices/{deviceId}/custom-properties/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/org-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|
+|GET|/api/org-units/{orgUnitId}/custom-properties/device-custom-property-defaults/{propertyId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/devices/{deviceId}/custom-properties|:heavy_check_mark:|:heavy_check_mark:||||
+
+## Device Filters
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/device-filters|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+
+## Device Tasks
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/devices/{deviceId}/scheduled-tasks|:heavy_check_mark:|||||
+
+## Devices
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/devices/{deviceId}/assets/lifecycle-info|:heavy_check_mark:|||||
+|PUT|/api/devices/{deviceId}/assets/lifecycle-info|:heavy_check_mark:|||||
+|PATCH|/api/devices/{deviceId}/assets/lifecycle-info|:heavy_check_mark:|||||
+|POST|/api/device|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/devices|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|GET|/api/devices|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:|:x:|
+|GET|/api/devices/{deviceId}|:heavy_check_mark:|||||
+|GET|/api/devices/{deviceId}/service-monitor-status|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/devices/{deviceId}/assets|:heavy_check_mark:|||||
+|GET|/api/devices/{deviceId}/activation-key|:heavy_check_mark:|||||
+|GET|/api/appliance-tasks/{taskId}|:heavy_check_mark:|||||
+
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+||||||||
