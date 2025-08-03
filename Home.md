@@ -85,6 +85,13 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 |DELETE|/api/devices/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
 |GET|/api/devices/{deviceId}/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
 
+## Organisation Units
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/service-orgs|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:|:x:|
+|POST|/api/service-orgs|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/service-orgs/{soId}/customers|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+
 | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
 | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
 ||||||||
