@@ -72,6 +72,19 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 |GET|/api/devices/{deviceId}/activation-key|:heavy_check_mark:|||||
 |GET|/api/appliance-tasks/{taskId}|:heavy_check_mark:|||||
 
+## Job Statuses
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|GET|/api/org-units/{orgUnitId}/job-statuses|:heavy_check_mark:|:heavy_check_mark:||||
+
+## Maintenance Windows
+| API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
+| -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
+|PUT|/api/devices/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
+|POST|/api/devices/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
+|DELETE|/api/devices/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/devices/{deviceId}/maintenance-windows|:heavy_check_mark:|:heavy_check_mark:||||
+
 | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
 | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
 ||||||||
