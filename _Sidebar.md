@@ -5,8 +5,8 @@
 ## API-Service
 
 ## Authentication
-- [Connect-Ncentral](Connect-Ncentral)
-- [Disconnect-Ncentral](Disconnect-Ncentral)
+- [Connect-Ncentral](Connect%u2010Ncentral)
+- [Disconnect-Ncentral](Disconnect%u2010Ncentral)
 
 ## Custom Properties
 
