@@ -91,6 +91,17 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 |GET|/api/service-orgs|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:|:x:|
 |POST|/api/service-orgs|:heavy_check_mark:|:heavy_check_mark:||||
 |GET|/api/service-orgs/{soId}/customers|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|POST|/api/service-orgs/{soId}/customers|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/customers/{customerId}/sites|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|POST|/api/customers/{customerId}/sites|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/sites|:heavy_check_mark:||:x:|:x:|:x:|
+|GET|/api/sites/{siteId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/service-orgs/{soId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units|:heavy_check_mark:||:x:|:x:|:x:|
+|GET|/api/org-units/{orgUnitId}|:heavy_check_mark:|:heavy_check_mark:||||
+|GET|/api/org-units/{orgUnitId}/children|:heavy_check_mark:|:heavy_check_mark:|:x:|:x:|:x:|
+|GET|/api/customers|:heavy_check_mark:||:x:|:x:|:x:|
+|GET|/api/customers/{customerId}|:heavy_check_mark:|:heavy_check_mark:||||
 
 | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
 | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
