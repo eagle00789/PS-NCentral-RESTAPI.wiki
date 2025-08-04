@@ -30,7 +30,7 @@ Below you will find a list of all API Endpoints with (if created) links to pages
 | API Category | API Type | API Endpoint | Implementable | Preview | Pagination | Sorting | Output field select | 
 | ------------ | -------- | ------------ | ------------- | ------- | ---------- | ------- | ------------------- |
 |POST|/api/auth/refresh|:heavy_check_mark:|||||
-|POST|/api/auth/authenticate|:heavy_check_mark:|||||
+|POST|[/api/auth/authenticate](../Connect‐Ncentral)|:heavy_check_mark:|||||
 |GET|/api/auth|:x:|||||
 |GET|/api/auth/validate|:heavy_check_mark:|||||
 
